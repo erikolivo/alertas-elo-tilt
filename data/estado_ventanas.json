@@ -1,20 +1,5 @@
 {
   "ventanas": {
-    "2026-11-25T12:00:00-05:00": {
-      "anunciada": true,
-      "anunciada_en": "2026-11-25T11:45:02.128196-05:00",
-      "fixture_ids": [
-        "401915378",
-        "401915293"
-      ],
-      "favoritos_alertados": [
-        "401915378"
-      ],
-      "cerrada": true,
-      "cerrada_en": "2026-11-25T15:50:17.951499-05:00",
-      "intentos_cierre": 4,
-      "ultimo_intento_cierre": "2026-11-25T15:50:17.951499-05:00"
-    },
     "2026-11-25T13:00:00-05:00": {
       "anunciada": true,
       "anunciada_en": "2026-11-25T12:45:13.587346-05:00",
