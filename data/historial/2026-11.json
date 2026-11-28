@@ -13005,6 +13005,48 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401882789",
+      "liga_slug": "all",
+      "equipo_local": "Real Madrid",
+      "equipo_visitante": "Alavés",
+      "favorito_predicho": "local",
+      "margen": 78.1,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401875530",
+      "liga_slug": "all",
+      "equipo_local": "Cambuur",
+      "equipo_visitante": "Sparta",
+      "favorito_predicho": "local",
+      "margen": 57.0,
+      "confianza_elo": 89.4,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401883100",
+      "liga_slug": "esp.2",
+      "equipo_local": "Valladolid",
+      "equipo_visitante": "Real Sociedad II",
+      "favorito_predicho": "local",
+      "margen": 48.9,
+      "confianza_elo": 62.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
