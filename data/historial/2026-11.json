@@ -13159,6 +13159,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401841336",
+      "liga_slug": "bra.1",
+      "equipo_local": "Botafogo",
+      "equipo_visitante": "Bahia",
+      "favorito_predicho": "visitante",
+      "margen": 41.9,
+      "confianza_elo": 100.0,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
