@@ -13117,6 +13117,48 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401878602",
+      "liga_slug": "all",
+      "equipo_local": "Carolina",
+      "equipo_visitante": "Dallas",
+      "favorito_predicho": "local",
+      "margen": 59.0,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401933217",
+      "liga_slug": "arg.2",
+      "equipo_local": "Dep. Madryn",
+      "equipo_visitante": "Gimnasia J.",
+      "favorito_predicho": "local",
+      "margen": 53.8,
+      "confianza_elo": 72.2,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401850706",
+      "liga_slug": "chi.1",
+      "equipo_local": "Colo Colo",
+      "equipo_visitante": "La Serena",
+      "favorito_predicho": "local",
+      "margen": 61.9,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
