@@ -13341,6 +13341,62 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401885390",
+      "liga_slug": "all",
+      "equipo_local": "Gil Vicente",
+      "equipo_visitante": "Estoril",
+      "favorito_predicho": "local",
+      "margen": 75.7,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401878925",
+      "liga_slug": "all",
+      "equipo_local": "Union SG",
+      "equipo_visitante": "KAA Gent",
+      "favorito_predicho": "local",
+      "margen": 53.7,
+      "confianza_elo": 68.1,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401843493",
+      "liga_slug": "all",
+      "equipo_local": "Viking FK",
+      "equipo_visitante": "Valerenga",
+      "favorito_predicho": "local",
+      "margen": 62.0,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401884727",
+      "liga_slug": "all",
+      "equipo_local": "Dortmund",
+      "equipo_visitante": "Leverkusen",
+      "favorito_predicho": "local",
+      "margen": 45.6,
+      "confianza_elo": 52.6,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
