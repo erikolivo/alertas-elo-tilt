@@ -823,10 +823,10 @@
         "401926705",
         "401926720"
       ],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 3,
-      "ultimo_intento_cierre": "2026-11-28T23:16:16.598026-05:00"
+      "cerrada": true,
+      "cerrada_en": "2026-11-28T23:46:23.659758-05:00",
+      "intentos_cierre": 4,
+      "ultimo_intento_cierre": "2026-11-28T23:46:23.659758-05:00"
     },
     "2026-11-28T21:00:00-05:00": {
       "anunciada": true,
@@ -863,6 +863,16 @@
       "fixture_ids": [
         "401921575"
       ],
+      "favoritos_alertados": [],
+      "cerrada": false,
+      "cerrada_en": null,
+      "intentos_cierre": 0,
+      "ultimo_intento_cierre": null
+    },
+    "2026-11-29T00:00:00-05:00": {
+      "anunciada": true,
+      "anunciada_en": "2026-11-28T23:46:23.659758-05:00",
+      "fixture_ids": [],
       "favoritos_alertados": [],
       "cerrada": false,
       "cerrada_en": null,
