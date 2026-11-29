@@ -13103,6 +13103,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401932611",
+      "liga_slug": "usa.ncaa.m.1",
+      "equipo_local": "Georgetown",
+      "equipo_visitante": "UCLA",
+      "favorito_predicho": "local",
+      "margen": 62.6,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
