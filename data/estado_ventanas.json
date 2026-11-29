@@ -768,10 +768,10 @@
         "401879643",
         "401870042"
       ],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 3,
-      "ultimo_intento_cierre": "2026-11-28T19:25:07.863268-05:00"
+      "cerrada": true,
+      "cerrada_en": "2026-11-28T19:55:17.850353-05:00",
+      "intentos_cierre": 4,
+      "ultimo_intento_cierre": "2026-11-28T19:55:17.850353-05:00"
     },
     "2026-11-28T17:00:00-05:00": {
       "anunciada": true,

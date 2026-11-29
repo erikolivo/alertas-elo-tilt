@@ -13047,6 +13047,62 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401879617",
+      "liga_slug": "gua.1",
+      "equipo_local": "Comunicaciones",
+      "equipo_visitante": "Xelajú MC",
+      "favorito_predicho": "visitante",
+      "margen": 45.8,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401879643",
+      "liga_slug": "gua.1",
+      "equipo_local": "San Pedro",
+      "equipo_visitante": "Guastatoya",
+      "favorito_predicho": "local",
+      "margen": 48.2,
+      "confianza_elo": 55.2,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401930036",
+      "liga_slug": "bol.1",
+      "equipo_local": "Guabirá",
+      "equipo_visitante": "Univ. de Vinto",
+      "favorito_predicho": "local",
+      "margen": 43.7,
+      "confianza_elo": 38.0,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401870042",
+      "liga_slug": "all",
+      "equipo_local": "Mexico",
+      "equipo_visitante": "Haiti",
+      "favorito_predicho": "local",
+      "margen": 45.3,
+      "confianza_elo": 61.9,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
