@@ -13271,6 +13271,48 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401930956",
+      "liga_slug": "all",
+      "equipo_local": "New Zealand",
+      "equipo_visitante": "Philippines",
+      "favorito_predicho": "local",
+      "margen": 68.2,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401934475",
+      "liga_slug": "mex.2",
+      "equipo_local": "CA La Paz",
+      "equipo_visitante": "Morelia",
+      "favorito_predicho": "local",
+      "margen": 48.2,
+      "confianza_elo": 67.5,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401931996",
+      "liga_slug": "all",
+      "equipo_local": "América",
+      "equipo_visitante": "Monterrey",
+      "favorito_predicho": "local",
+      "margen": 55.8,
+      "confianza_elo": 71.6,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
