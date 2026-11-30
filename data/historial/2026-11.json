@@ -13467,6 +13467,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401850702",
+      "liga_slug": "chi.1",
+      "equipo_local": "U Católica",
+      "equipo_visitante": "Huachipato",
+      "favorito_predicho": "local",
+      "margen": 41.9,
+      "confianza_elo": 36.1,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
