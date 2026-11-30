@@ -13537,6 +13537,48 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401932613",
+      "liga_slug": "usa.ncaa.m.1",
+      "equipo_local": "Kansas City",
+      "equipo_visitante": "Vermont",
+      "favorito_predicho": "local",
+      "margen": 46.5,
+      "confianza_elo": 52.4,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401936657",
+      "liga_slug": "all",
+      "equipo_local": "Boca ",
+      "equipo_visitante": "Gimnasia LP",
+      "favorito_predicho": "local",
+      "margen": 64.6,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401850701",
+      "liga_slug": "chi.1",
+      "equipo_local": "Unión La Calera",
+      "equipo_visitante": "U Concepción",
+      "favorito_predicho": "local",
+      "margen": 58.6,
+      "confianza_elo": 94.1,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
