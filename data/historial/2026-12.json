@@ -1,0 +1,18 @@
+{
+  "ventanas": [
+    {
+      "fixture_id": "401932682",
+      "liga_slug": "all",
+      "equipo_local": "Baylor",
+      "equipo_visitante": "Colorado",
+      "favorito_predicho": "local",
+      "margen": 49.0,
+      "confianza_elo": 86.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    }
+  ]
+}
