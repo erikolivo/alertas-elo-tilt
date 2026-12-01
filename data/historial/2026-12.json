@@ -111,6 +111,34 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401932279",
+      "liga_slug": "all",
+      "equipo_local": "Papua New Guinea",
+      "equipo_visitante": "Chinese Taipei",
+      "favorito_predicho": "local",
+      "margen": 69.3,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401937021",
+      "liga_slug": "all",
+      "equipo_local": "Greece",
+      "equipo_visitante": "Ecuador ",
+      "favorito_predicho": "local",
+      "margen": 58.0,
+      "confianza_elo": 79.5,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
