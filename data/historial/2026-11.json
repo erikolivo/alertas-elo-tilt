@@ -13621,6 +13621,48 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401932686",
+      "liga_slug": "all",
+      "equipo_local": "Michigan St",
+      "equipo_visitante": "Kansas",
+      "favorito_predicho": "local",
+      "margen": 58.2,
+      "confianza_elo": 83.2,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401932679",
+      "liga_slug": "all",
+      "equipo_local": "North Carolina",
+      "equipo_visitante": "Stanford",
+      "favorito_predicho": "local",
+      "margen": 47.5,
+      "confianza_elo": 49.4,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401932685",
+      "liga_slug": "all",
+      "equipo_local": "Notre Dame",
+      "equipo_visitante": "Utah State",
+      "favorito_predicho": "local",
+      "margen": 45.3,
+      "confianza_elo": 52.7,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
