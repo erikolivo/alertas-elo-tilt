@@ -69,6 +69,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401934256",
+      "liga_slug": "all",
+      "equipo_local": "China",
+      "equipo_visitante": "Albania",
+      "favorito_predicho": "local",
+      "margen": 40.4,
+      "confianza_elo": 0.8,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
