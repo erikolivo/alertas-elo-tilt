@@ -1,20 +1,5 @@
 {
   "ventanas": {
-    "2026-11-27T19:00:00-05:00": {
-      "anunciada": true,
-      "anunciada_en": "2026-11-27T18:45:46.663951-05:00",
-      "fixture_ids": [
-        "401933219",
-        "401933198"
-      ],
-      "favoritos_alertados": [
-        "401933198"
-      ],
-      "cerrada": true,
-      "cerrada_en": "2026-11-27T22:48:14.334101-05:00",
-      "intentos_cierre": 4,
-      "ultimo_intento_cierre": "2026-11-27T22:48:14.334101-05:00"
-    },
     "2026-11-27T20:00:00-05:00": {
       "anunciada": true,
       "anunciada_en": "2026-11-27T19:46:03.687793-05:00",
@@ -840,10 +825,10 @@
       "favoritos_alertados": [
         "401932681"
       ],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 3,
-      "ultimo_intento_cierre": "2026-11-30T22:19:02.332583-05:00"
+      "cerrada": true,
+      "cerrada_en": "2026-11-30T23:20:38.256970-05:00",
+      "intentos_cierre": 4,
+      "ultimo_intento_cierre": "2026-11-30T23:20:38.256970-05:00"
     },
     "2026-11-30T20:00:00-05:00": {
       "anunciada": true,
@@ -856,18 +841,18 @@
       ],
       "cerrada": false,
       "cerrada_en": null,
-      "intentos_cierre": 1,
-      "ultimo_intento_cierre": "2026-11-30T22:19:02.332583-05:00"
+      "intentos_cierre": 2,
+      "ultimo_intento_cierre": "2026-11-30T23:20:38.256970-05:00"
     },
     "2026-11-30T21:00:00-05:00": {
       "anunciada": true,
       "anunciada_en": "2026-11-30T20:48:40.197766-05:00",
       "fixture_ids": [],
       "favoritos_alertados": [],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 0,
-      "ultimo_intento_cierre": null
+      "cerrada": true,
+      "cerrada_en": "2026-11-30T23:20:38.256970-05:00",
+      "intentos_cierre": 1,
+      "ultimo_intento_cierre": "2026-11-30T23:20:38.256970-05:00"
     },
     "2026-11-30T22:00:00-05:00": {
       "anunciada": true,
