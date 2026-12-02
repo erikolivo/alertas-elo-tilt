@@ -587,6 +587,34 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401912495",
+      "liga_slug": "all",
+      "equipo_local": "Como",
+      "equipo_visitante": "Cremonese",
+      "favorito_predicho": "local",
+      "margen": 54.3,
+      "confianza_elo": 75.5,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401882700",
+      "liga_slug": "all",
+      "equipo_local": "Barcelona",
+      "equipo_visitante": "Atlético",
+      "favorito_predicho": "local",
+      "margen": 56.4,
+      "confianza_elo": 94.6,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
