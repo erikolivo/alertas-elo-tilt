@@ -153,6 +153,34 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401936656",
+      "liga_slug": "all",
+      "equipo_local": "Ivory Coast",
+      "equipo_visitante": "Senegal",
+      "favorito_predicho": "local",
+      "margen": 47.6,
+      "confianza_elo": 50.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401932298",
+      "liga_slug": "all",
+      "equipo_local": "Uzbekistan",
+      "equipo_visitante": "Ghana",
+      "favorito_predicho": "local",
+      "margen": 48.7,
+      "confianza_elo": 68.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
