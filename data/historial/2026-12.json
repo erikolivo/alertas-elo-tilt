@@ -419,6 +419,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401932936",
+      "liga_slug": "all",
+      "equipo_local": "Leverkusen",
+      "equipo_visitante": "RB Leipzig",
+      "favorito_predicho": "local",
+      "margen": 45.7,
+      "confianza_elo": 50.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
