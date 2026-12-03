@@ -615,6 +615,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401917874",
+      "liga_slug": "all",
+      "equipo_local": "Panama",
+      "equipo_visitante": "Haiti",
+      "favorito_predicho": "local",
+      "margen": 46.7,
+      "confianza_elo": 39.1,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
