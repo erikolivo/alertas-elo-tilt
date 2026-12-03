@@ -685,6 +685,76 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401933719",
+      "liga_slug": "all",
+      "equipo_local": "New England",
+      "equipo_visitante": "Philadelphia",
+      "favorito_predicho": "local",
+      "margen": 45.7,
+      "confianza_elo": 52.9,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401841340",
+      "liga_slug": "all",
+      "equipo_local": "Cruzeiro",
+      "equipo_visitante": "Internacional",
+      "favorito_predicho": "local",
+      "margen": 73.9,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401841341",
+      "liga_slug": "all",
+      "equipo_local": "Flamengo",
+      "equipo_visitante": "Chapecoense",
+      "favorito_predicho": "local",
+      "margen": 73.5,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401841346",
+      "liga_slug": "all",
+      "equipo_local": "Santos",
+      "equipo_visitante": "Botafogo",
+      "favorito_predicho": "local",
+      "margen": 67.1,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401841342",
+      "liga_slug": "all",
+      "equipo_local": "Vasco",
+      "equipo_visitante": "Vitória",
+      "favorito_predicho": "local",
+      "margen": 62.9,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
