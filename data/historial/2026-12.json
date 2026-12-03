@@ -643,6 +643,48 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401932277",
+      "liga_slug": "all",
+      "equipo_local": "Boca ",
+      "equipo_visitante": "Platense",
+      "favorito_predicho": "local",
+      "margen": 70.9,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401937337",
+      "liga_slug": "all",
+      "equipo_local": "Colón SF",
+      "equipo_visitante": "T. Suárez",
+      "favorito_predicho": "local",
+      "margen": 43.8,
+      "confianza_elo": 35.0,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401937355",
+      "liga_slug": "all",
+      "equipo_local": "Dep. Madryn",
+      "equipo_visitante": "Atlanta",
+      "favorito_predicho": "local",
+      "margen": 50.9,
+      "confianza_elo": 66.8,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
