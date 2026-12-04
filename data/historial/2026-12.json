@@ -1035,6 +1035,62 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401882786",
+      "liga_slug": "all",
+      "equipo_local": "Alavés",
+      "equipo_visitante": "Espanyol",
+      "favorito_predicho": "local",
+      "margen": 54.9,
+      "confianza_elo": 75.1,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401932875",
+      "liga_slug": "all",
+      "equipo_local": "Spain",
+      "equipo_visitante": "Venezuela",
+      "favorito_predicho": "local",
+      "margen": 70.5,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401885376",
+      "liga_slug": "all",
+      "equipo_local": "Sporting",
+      "equipo_visitante": "Maritimo",
+      "favorito_predicho": "local",
+      "margen": 70.2,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401888552",
+      "liga_slug": "all",
+      "equipo_local": "Olimpia",
+      "equipo_visitante": "San Lorenzo",
+      "favorito_predicho": "local",
+      "margen": 76.3,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
