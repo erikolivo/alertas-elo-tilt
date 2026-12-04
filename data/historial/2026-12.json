@@ -895,6 +895,34 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401888231",
+      "liga_slug": "all",
+      "equipo_local": "Galatasaray",
+      "equipo_visitante": "Caykur Rizespor",
+      "favorito_predicho": "local",
+      "margen": 57.3,
+      "confianza_elo": 92.9,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401902000",
+      "liga_slug": "all",
+      "equipo_local": "Marumo",
+      "equipo_visitante": "Chippa Utd",
+      "favorito_predicho": "visitante",
+      "margen": 43.3,
+      "confianza_elo": 100.0,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
