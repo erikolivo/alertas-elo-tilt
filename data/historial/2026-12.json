@@ -1189,6 +1189,48 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401937513",
+      "liga_slug": "all",
+      "equipo_local": "Suriname",
+      "equipo_visitante": "Aruba",
+      "favorito_predicho": "local",
+      "margen": 60.2,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401937674",
+      "liga_slug": "all",
+      "equipo_local": "Singapore",
+      "equipo_visitante": "Bangladesh",
+      "favorito_predicho": "local",
+      "margen": 48.5,
+      "confianza_elo": 90.7,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401925399",
+      "liga_slug": "ind.1",
+      "equipo_local": "GOA",
+      "equipo_visitante": "Mumbai City ",
+      "favorito_predicho": "local",
+      "margen": 58.2,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
