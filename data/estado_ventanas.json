@@ -1038,6 +1038,34 @@
       "cerrada_en": null,
       "intentos_cierre": 0,
       "ultimo_intento_cierre": null
+    },
+    "2026-12-05T15:00:00-05:00": {
+      "anunciada": true,
+      "anunciada_en": "2026-12-05T14:48:45.964727-05:00",
+      "fixture_ids": [
+        "401879214",
+        "401882783",
+        "401933791",
+        "401875526",
+        "401917923",
+        "401936475",
+        "401883095",
+        "401930475",
+        "401916364",
+        "401885382"
+      ],
+      "favoritos_alertados": [
+        "401882783",
+        "401933791",
+        "401875526",
+        "401917923",
+        "401930475",
+        "401916364"
+      ],
+      "cerrada": false,
+      "cerrada_en": null,
+      "intentos_cierre": 0,
+      "ultimo_intento_cierre": null
     }
   }
 }
