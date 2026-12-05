@@ -1119,6 +1119,34 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401937457",
+      "liga_slug": "all",
+      "equipo_local": "Carolina",
+      "equipo_visitante": "Lexington",
+      "favorito_predicho": "local",
+      "margen": 54.6,
+      "confianza_elo": 81.9,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401932621",
+      "liga_slug": "all",
+      "equipo_local": "SMU",
+      "equipo_visitante": "South Carolina",
+      "favorito_predicho": "local",
+      "margen": 56.0,
+      "confianza_elo": 94.2,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
