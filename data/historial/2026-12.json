@@ -1175,6 +1175,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401888232",
+      "liga_slug": "all",
+      "equipo_local": "Konyaspor",
+      "equipo_visitante": "Gaziantep",
+      "favorito_predicho": "local",
+      "margen": 43.7,
+      "confianza_elo": 36.8,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
