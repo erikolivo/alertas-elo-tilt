@@ -849,8 +849,8 @@
       ],
       "cerrada": false,
       "cerrada_en": null,
-      "intentos_cierre": 2,
-      "ultimo_intento_cierre": "2026-12-05T10:49:23.988590-05:00"
+      "intentos_cierre": 3,
+      "ultimo_intento_cierre": "2026-12-05T11:19:31.194860-05:00"
     },
     "2026-12-05T09:00:00-05:00": {
       "anunciada": true,
@@ -882,8 +882,8 @@
       ],
       "cerrada": false,
       "cerrada_en": null,
-      "intentos_cierre": 0,
-      "ultimo_intento_cierre": null
+      "intentos_cierre": 1,
+      "ultimo_intento_cierre": "2026-12-05T11:19:31.194860-05:00"
     },
     "2026-12-05T10:00:00-05:00": {
       "anunciada": true,
