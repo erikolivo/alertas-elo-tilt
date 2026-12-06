@@ -2225,6 +2225,34 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401921358",
+      "liga_slug": "all",
+      "equipo_local": "Cuenca",
+      "equipo_visitante": "Delfín",
+      "favorito_predicho": "local",
+      "margen": 40.5,
+      "confianza_elo": 22.0,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401874995",
+      "liga_slug": "all",
+      "equipo_local": "Milan",
+      "equipo_visitante": "Parma",
+      "favorito_predicho": "local",
+      "margen": 72.4,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
