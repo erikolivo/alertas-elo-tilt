@@ -1987,6 +1987,48 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401850715",
+      "liga_slug": "chi.1",
+      "equipo_local": "La Serena",
+      "equipo_visitante": "Audax Italiano",
+      "favorito_predicho": "local",
+      "margen": 63.2,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401937459",
+      "liga_slug": "gua.1",
+      "equipo_local": "Xelajú MC",
+      "equipo_visitante": "Guastatoya",
+      "favorito_predicho": "local",
+      "margen": 50.5,
+      "confianza_elo": 66.5,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401921315",
+      "liga_slug": "ecu.1",
+      "equipo_local": "Aucas",
+      "equipo_visitante": "U. Católica",
+      "favorito_predicho": "local",
+      "margen": 50.1,
+      "confianza_elo": 64.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
