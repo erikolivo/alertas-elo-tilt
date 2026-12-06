@@ -2183,6 +2183,48 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401875524",
+      "liga_slug": "all",
+      "equipo_local": "Heerenveen",
+      "equipo_visitante": "Cambuur",
+      "favorito_predicho": "local",
+      "margen": 54.6,
+      "confianza_elo": 85.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401875017",
+      "liga_slug": "all",
+      "equipo_local": "Genoa",
+      "equipo_visitante": "Torino",
+      "favorito_predicho": "local",
+      "margen": 46.0,
+      "confianza_elo": 38.6,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401925397",
+      "liga_slug": "ind.1",
+      "equipo_local": "Kerala",
+      "equipo_visitante": "Churchill",
+      "favorito_predicho": "local",
+      "margen": 50.9,
+      "confianza_elo": 82.4,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
