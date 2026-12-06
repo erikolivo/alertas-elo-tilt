@@ -2085,6 +2085,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401937452",
+      "liga_slug": "hon.1",
+      "equipo_local": "Motagua",
+      "equipo_visitante": "UPNFM",
+      "favorito_predicho": "local",
+      "margen": 64.1,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
