@@ -12,16 +12,6 @@
       "intentos_cierre": 4,
       "ultimo_intento_cierre": "2026-12-03T23:49:17.389616-05:00"
     },
-    "2026-12-03T21:00:00-05:00": {
-      "anunciada": true,
-      "anunciada_en": "2026-12-03T20:48:37.673190-05:00",
-      "fixture_ids": [],
-      "favoritos_alertados": [],
-      "cerrada": true,
-      "cerrada_en": "2026-12-03T23:19:10.502185-05:00",
-      "intentos_cierre": 1,
-      "ultimo_intento_cierre": "2026-12-03T23:19:10.502185-05:00"
-    },
     "2026-12-03T22:00:00-05:00": {
       "anunciada": true,
       "anunciada_en": "2026-12-03T21:48:49.704186-05:00",
