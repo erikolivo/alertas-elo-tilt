@@ -1012,18 +1012,18 @@
       ],
       "cerrada": false,
       "cerrada_en": null,
-      "intentos_cierre": 2,
-      "ultimo_intento_cierre": "2026-12-06T23:47:49.246275-05:00"
+      "intentos_cierre": 3,
+      "ultimo_intento_cierre": "2026-12-07T00:17:57.438367-05:00"
     },
     "2026-12-06T22:00:00-05:00": {
       "anunciada": true,
       "anunciada_en": "2026-12-06T21:47:15.245726-05:00",
       "fixture_ids": [],
       "favoritos_alertados": [],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 0,
-      "ultimo_intento_cierre": null
+      "cerrada": true,
+      "cerrada_en": "2026-12-07T00:17:57.438367-05:00",
+      "intentos_cierre": 1,
+      "ultimo_intento_cierre": "2026-12-07T00:17:57.438367-05:00"
     },
     "2026-12-06T23:00:00-05:00": {
       "anunciada": true,
