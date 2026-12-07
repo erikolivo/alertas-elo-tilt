@@ -2309,6 +2309,34 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401850708",
+      "liga_slug": "all",
+      "equipo_local": "Cobresal",
+      "equipo_visitante": "Colo Colo",
+      "favorito_predicho": "visitante",
+      "margen": 46.3,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401850714",
+      "liga_slug": "all",
+      "equipo_local": "U de Chile",
+      "equipo_visitante": "Unión La Calera",
+      "favorito_predicho": "local",
+      "margen": 63.8,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
