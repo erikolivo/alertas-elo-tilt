@@ -2421,6 +2421,34 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401930677",
+      "liga_slug": "all",
+      "equipo_local": "Gokulam",
+      "equipo_visitante": "Real Kashmir",
+      "favorito_predicho": "local",
+      "margen": 61.5,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401882443",
+      "liga_slug": "all",
+      "equipo_local": "Atlético Madrid",
+      "equipo_visitante": "Tenerife",
+      "favorito_predicho": "local",
+      "margen": 58.3,
+      "confianza_elo": 92.9,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
