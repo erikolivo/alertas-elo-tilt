@@ -594,8 +594,8 @@
       "favoritos_alertados": [],
       "cerrada": false,
       "cerrada_en": null,
-      "intentos_cierre": 2,
-      "ultimo_intento_cierre": "2026-12-09T16:59:26.622718-05:00"
+      "intentos_cierre": 3,
+      "ultimo_intento_cierre": "2026-12-09T17:29:31.597688-05:00"
     },
     "2026-12-09T09:00:00-05:00": {
       "anunciada": true,
@@ -606,8 +606,8 @@
       "favoritos_alertados": [],
       "cerrada": false,
       "cerrada_en": null,
-      "intentos_cierre": 2,
-      "ultimo_intento_cierre": "2026-12-09T16:59:26.622718-05:00"
+      "intentos_cierre": 3,
+      "ultimo_intento_cierre": "2026-12-09T17:29:31.597688-05:00"
     },
     "2026-12-09T10:00:00-05:00": {
       "anunciada": true,
