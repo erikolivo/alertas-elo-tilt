@@ -2533,6 +2533,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401925392",
+      "liga_slug": "all",
+      "equipo_local": "Chennaiyin",
+      "equipo_visitante": "Churchill",
+      "favorito_predicho": "local",
+      "margen": 63.2,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
