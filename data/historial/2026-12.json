@@ -2491,6 +2491,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401932061",
+      "liga_slug": "all",
+      "equipo_local": "Guadalajara",
+      "equipo_visitante": "Monterrey",
+      "favorito_predicho": "local",
+      "margen": 60.2,
+      "confianza_elo": 92.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
