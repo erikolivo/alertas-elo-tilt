@@ -2631,6 +2631,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401900859",
+      "liga_slug": "all",
+      "equipo_local": "Al Kholood",
+      "equipo_visitante": "Al Hilal",
+      "favorito_predicho": "visitante",
+      "margen": 49.6,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
