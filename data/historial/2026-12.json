@@ -2645,6 +2645,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401885024",
+      "liga_slug": "all",
+      "equipo_local": "Magdeburg",
+      "equipo_visitante": "1. FC Nürnberg",
+      "favorito_predicho": "local",
+      "margen": 55.6,
+      "confianza_elo": 69.8,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
