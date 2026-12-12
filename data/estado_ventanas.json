@@ -843,10 +843,10 @@
         "401885373",
         "401930882"
       ],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 3,
-      "ultimo_intento_cierre": "2026-12-12T13:17:04.256122-05:00"
+      "cerrada": true,
+      "cerrada_en": "2026-12-12T13:47:11.512662-05:00",
+      "intentos_cierre": 4,
+      "ultimo_intento_cierre": "2026-12-12T13:47:11.512662-05:00"
     },
     "2026-12-12T11:00:00-05:00": {
       "anunciada": true,
@@ -866,8 +866,8 @@
       ],
       "cerrada": false,
       "cerrada_en": null,
-      "intentos_cierre": 1,
-      "ultimo_intento_cierre": "2026-12-12T13:17:04.256122-05:00"
+      "intentos_cierre": 2,
+      "ultimo_intento_cierre": "2026-12-12T13:47:11.512662-05:00"
     },
     "2026-12-12T12:00:00-05:00": {
       "anunciada": true,
@@ -913,6 +913,37 @@
       "favoritos_alertados": [
         "401899492",
         "401881729"
+      ],
+      "cerrada": false,
+      "cerrada_en": null,
+      "intentos_cierre": 0,
+      "ultimo_intento_cierre": null
+    },
+    "2026-12-12T14:00:00-05:00": {
+      "anunciada": true,
+      "anunciada_en": "2026-12-12T13:47:11.512662-05:00",
+      "fixture_ids": [
+        "401931776",
+        "401876670",
+        "401938079",
+        "401938062",
+        "401938061",
+        "401932124",
+        "401882436",
+        "401885027",
+        "401874821",
+        "401876376",
+        "401876374",
+        "401876373",
+        "401876371",
+        "401878921",
+        "401878920"
+      ],
+      "favoritos_alertados": [
+        "401938079",
+        "401882436",
+        "401885027",
+        "401876374"
       ],
       "cerrada": false,
       "cerrada_en": null,
