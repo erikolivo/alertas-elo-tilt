@@ -2813,6 +2813,34 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401938064",
+      "liga_slug": "all",
+      "equipo_local": "Aurora",
+      "equipo_visitante": "Blooming",
+      "favorito_predicho": "local",
+      "margen": 49.6,
+      "confianza_elo": 60.5,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401938065",
+      "liga_slug": "all",
+      "equipo_local": "Strongest",
+      "equipo_visitante": "Guabirá",
+      "favorito_predicho": "local",
+      "margen": 41.3,
+      "confianza_elo": 38.0,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
