@@ -684,10 +684,10 @@
         "401892126"
       ],
       "favoritos_alertados": [],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 3,
-      "ultimo_intento_cierre": "2026-12-12T02:21:24.581700-05:00"
+      "cerrada": true,
+      "cerrada_en": "2026-12-12T02:51:30.476613-05:00",
+      "intentos_cierre": 4,
+      "ultimo_intento_cierre": "2026-12-12T02:51:30.476613-05:00"
     },
     "2026-12-12T00:00:00-05:00": {
       "anunciada": true,
