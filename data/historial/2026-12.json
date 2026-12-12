@@ -2939,6 +2939,48 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401883089",
+      "liga_slug": "all",
+      "equipo_local": "Leganés",
+      "equipo_visitante": "Ceuta",
+      "favorito_predicho": "local",
+      "margen": 58.8,
+      "confianza_elo": 98.6,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401876667",
+      "liga_slug": "all",
+      "equipo_local": "Pau",
+      "equipo_visitante": "St. Étienne",
+      "favorito_predicho": "visitante",
+      "margen": 43.4,
+      "confianza_elo": 100.0,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401876666",
+      "liga_slug": "all",
+      "equipo_local": "Red Star FC ",
+      "equipo_visitante": "Grenoble",
+      "favorito_predicho": "local",
+      "margen": 63.1,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
