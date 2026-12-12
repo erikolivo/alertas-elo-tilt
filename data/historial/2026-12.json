@@ -2841,6 +2841,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401938063",
+      "liga_slug": "all",
+      "equipo_local": "Oriente",
+      "equipo_visitante": "Real Oruro",
+      "favorito_predicho": "local",
+      "margen": 50.6,
+      "confianza_elo": 66.4,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
