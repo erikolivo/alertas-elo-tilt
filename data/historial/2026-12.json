@@ -3737,6 +3737,62 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401902847",
+      "liga_slug": "all",
+      "equipo_local": "C Palace",
+      "equipo_visitante": "Man City",
+      "favorito_predicho": "visitante",
+      "margen": 55.2,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401902850",
+      "liga_slug": "all",
+      "equipo_local": "Man Utd",
+      "equipo_visitante": "Brighton",
+      "favorito_predicho": "local",
+      "margen": 61.4,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401934695",
+      "liga_slug": "all",
+      "equipo_local": "Norwich",
+      "equipo_visitante": "Bristol City",
+      "favorito_predicho": "local",
+      "margen": 63.6,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401885028",
+      "liga_slug": "all",
+      "equipo_local": "Bochum",
+      "equipo_visitante": "Heidenheim",
+      "favorito_predicho": "local",
+      "margen": 48.5,
+      "confianza_elo": 51.9,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
