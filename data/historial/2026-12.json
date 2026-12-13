@@ -3667,6 +3667,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401892123",
+      "liga_slug": "all",
+      "equipo_local": "Western Sydney",
+      "equipo_visitante": "Wellington",
+      "favorito_predicho": "local",
+      "margen": 42.7,
+      "confianza_elo": 48.6,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
