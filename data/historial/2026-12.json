@@ -3415,6 +3415,48 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401900858",
+      "liga_slug": "all",
+      "equipo_local": "Al Nassr",
+      "equipo_visitante": "Al Shabab",
+      "favorito_predicho": "local",
+      "margen": 59.2,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401888227",
+      "liga_slug": "all",
+      "equipo_local": "Eyupspor",
+      "equipo_visitante": "Galatasaray",
+      "favorito_predicho": "visitante",
+      "margen": 71.8,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401876370",
+      "liga_slug": "all",
+      "equipo_local": "PSG",
+      "equipo_visitante": "Paris FC",
+      "favorito_predicho": "local",
+      "margen": 68.7,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
