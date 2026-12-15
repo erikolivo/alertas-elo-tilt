@@ -4171,6 +4171,48 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401900854",
+      "liga_slug": "all",
+      "equipo_local": "Al Ahli",
+      "equipo_visitante": "Al Ettifaq",
+      "favorito_predicho": "local",
+      "margen": 52.4,
+      "confianza_elo": 71.8,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401901988",
+      "liga_slug": "all",
+      "equipo_local": "Durban",
+      "equipo_visitante": "Marumo",
+      "favorito_predicho": "local",
+      "margen": 49.1,
+      "confianza_elo": 73.4,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401901987",
+      "liga_slug": "all",
+      "equipo_local": "Kaizer Chiefs",
+      "equipo_visitante": "TS Galaxy",
+      "favorito_predicho": "local",
+      "margen": 67.1,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
