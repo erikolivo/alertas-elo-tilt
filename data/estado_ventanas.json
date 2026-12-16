@@ -1,36 +1,5 @@
 {
   "ventanas": {
-    "2026-12-13T08:00:00-05:00": {
-      "anunciada": true,
-      "anunciada_en": "2026-12-13T07:49:05.492591-05:00",
-      "fixture_ids": [
-        "401882776",
-        "401934668",
-        "401934669",
-        "401934670",
-        "401934698",
-        "401934672",
-        "401888225",
-        "401888224",
-        "401883091",
-        "401930674",
-        "401875518",
-        "401875512",
-        "401934697",
-        "401881728",
-        "401881731"
-      ],
-      "favoritos_alertados": [
-        "401882776",
-        "401934670",
-        "401888224",
-        "401881731"
-      ],
-      "cerrada": true,
-      "cerrada_en": "2026-12-13T11:50:10.112070-05:00",
-      "intentos_cierre": 4,
-      "ultimo_intento_cierre": "2026-12-13T11:50:10.112070-05:00"
-    },
     "2026-12-13T09:00:00-05:00": {
       "anunciada": true,
       "anunciada_en": "2026-12-13T08:49:17.025555-05:00",
@@ -653,10 +622,10 @@
       "favoritos_alertados": [
         "401901986"
       ],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 3,
-      "ultimo_intento_cierre": "2026-12-16T11:17:57.717166-05:00"
+      "cerrada": true,
+      "cerrada_en": "2026-12-16T14:19:19.242510-05:00",
+      "intentos_cierre": 4,
+      "ultimo_intento_cierre": "2026-12-16T14:19:19.242510-05:00"
     },
     "2026-12-16T09:00:00-05:00": {
       "anunciada": true,
@@ -670,18 +639,18 @@
       "favoritos_alertados": [],
       "cerrada": false,
       "cerrada_en": null,
-      "intentos_cierre": 1,
-      "ultimo_intento_cierre": "2026-12-16T11:17:57.717166-05:00"
+      "intentos_cierre": 2,
+      "ultimo_intento_cierre": "2026-12-16T14:19:19.242510-05:00"
     },
     "2026-12-16T10:00:00-05:00": {
       "anunciada": true,
       "anunciada_en": "2026-12-16T09:47:38.251013-05:00",
       "fixture_ids": [],
       "favoritos_alertados": [],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 0,
-      "ultimo_intento_cierre": null
+      "cerrada": true,
+      "cerrada_en": "2026-12-16T14:19:19.242510-05:00",
+      "intentos_cierre": 1,
+      "ultimo_intento_cierre": "2026-12-16T14:19:19.242510-05:00"
     },
     "2026-12-16T11:00:00-05:00": {
       "anunciada": true,
@@ -694,8 +663,8 @@
       "favoritos_alertados": [],
       "cerrada": false,
       "cerrada_en": null,
-      "intentos_cierre": 0,
-      "ultimo_intento_cierre": null
+      "intentos_cierre": 1,
+      "ultimo_intento_cierre": "2026-12-16T14:19:19.242510-05:00"
     }
   }
 }
