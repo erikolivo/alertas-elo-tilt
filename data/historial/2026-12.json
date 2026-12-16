@@ -4283,6 +4283,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401925387",
+      "liga_slug": "all",
+      "equipo_local": "Chennaiyin",
+      "equipo_visitante": "Inter Kashi",
+      "favorito_predicho": "local",
+      "margen": 72.7,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
