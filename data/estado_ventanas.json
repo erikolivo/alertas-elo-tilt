@@ -640,10 +640,10 @@
         "401938073"
       ],
       "favoritos_alertados": [],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 3,
-      "ultimo_intento_cierre": "2026-12-17T16:21:10.686679-05:00"
+      "cerrada": true,
+      "cerrada_en": "2026-12-17T16:51:17.900557-05:00",
+      "intentos_cierre": 4,
+      "ultimo_intento_cierre": "2026-12-17T16:51:17.900557-05:00"
     },
     "2026-12-17T14:00:00-05:00": {
       "anunciada": true,
