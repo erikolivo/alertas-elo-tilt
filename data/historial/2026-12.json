@@ -4465,6 +4465,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401942479",
+      "liga_slug": "all",
+      "equipo_local": "Marathón",
+      "equipo_visitante": "Olimpia",
+      "favorito_predicho": "local",
+      "margen": 43.2,
+      "confianza_elo": 36.0,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
