@@ -636,8 +636,8 @@
       "favoritos_alertados": [],
       "cerrada": false,
       "cerrada_en": null,
-      "intentos_cierre": 0,
-      "ultimo_intento_cierre": null
+      "intentos_cierre": 1,
+      "ultimo_intento_cierre": "2026-12-16T23:16:28.877258-05:00"
     },
     "2026-12-16T22:00:00-05:00": {
       "anunciada": true,
