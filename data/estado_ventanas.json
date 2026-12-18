@@ -707,10 +707,10 @@
       "favoritos_alertados": [
         "401885595"
       ],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 3,
-      "ultimo_intento_cierre": "2026-12-18T18:19:48.112421-05:00"
+      "cerrada": true,
+      "cerrada_en": "2026-12-18T18:53:30.842388-05:00",
+      "intentos_cierre": 4,
+      "ultimo_intento_cierre": "2026-12-18T18:53:30.842388-05:00"
     },
     "2026-12-18T16:00:00-05:00": {
       "anunciada": true,
