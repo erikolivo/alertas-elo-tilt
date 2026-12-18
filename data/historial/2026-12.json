@@ -4675,6 +4675,76 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401876073",
+      "liga_slug": "all",
+      "equipo_local": "FC Volendam",
+      "equipo_visitante": "Emmen",
+      "favorito_predicho": "local",
+      "margen": 43.9,
+      "confianza_elo": 35.7,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401876075",
+      "liga_slug": "all",
+      "equipo_local": "NAC Breda",
+      "equipo_visitante": "Roda JC",
+      "favorito_predicho": "local",
+      "margen": 43.3,
+      "confianza_elo": 31.1,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401932154",
+      "liga_slug": "all",
+      "equipo_local": "ES Tunis",
+      "equipo_visitante": "Petro de Luanda",
+      "favorito_predicho": "local",
+      "margen": 47.5,
+      "confianza_elo": 62.6,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401884700",
+      "liga_slug": "all",
+      "equipo_local": "Bayern",
+      "equipo_visitante": "Bremen",
+      "favorito_predicho": "local",
+      "margen": 56.1,
+      "confianza_elo": 87.6,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401874996",
+      "liga_slug": "all",
+      "equipo_local": "Lecce",
+      "equipo_visitante": "Inter Milan",
+      "favorito_predicho": "visitante",
+      "margen": 55.5,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
