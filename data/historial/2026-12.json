@@ -4633,6 +4633,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401942454",
+      "liga_slug": "all",
+      "equipo_local": "Xelajú MC",
+      "equipo_visitante": "Municipal",
+      "favorito_predicho": "local",
+      "margen": 47.1,
+      "confianza_elo": 52.6,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }

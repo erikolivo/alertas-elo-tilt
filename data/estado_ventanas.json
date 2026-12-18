@@ -711,10 +711,10 @@
       "favoritos_alertados": [
         "401942454"
       ],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 3,
-      "ultimo_intento_cierre": "2026-12-17T19:16:18.186023-05:00"
+      "cerrada": true,
+      "cerrada_en": "2026-12-17T19:46:22.552931-05:00",
+      "intentos_cierre": 4,
+      "ultimo_intento_cierre": "2026-12-17T19:46:22.552931-05:00"
     },
     "2026-12-17T17:00:00-05:00": {
       "anunciada": true,
@@ -739,6 +739,16 @@
     "2026-12-17T19:00:00-05:00": {
       "anunciada": true,
       "anunciada_en": "2026-12-17T18:46:09.470839-05:00",
+      "fixture_ids": [],
+      "favoritos_alertados": [],
+      "cerrada": false,
+      "cerrada_en": null,
+      "intentos_cierre": 0,
+      "ultimo_intento_cierre": null
+    },
+    "2026-12-17T20:00:00-05:00": {
+      "anunciada": true,
+      "anunciada_en": "2026-12-17T19:46:22.552931-05:00",
       "fixture_ids": [],
       "favoritos_alertados": [],
       "cerrada": false,
