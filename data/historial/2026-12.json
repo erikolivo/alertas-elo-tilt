@@ -5389,6 +5389,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401896705",
+      "liga_slug": "all",
+      "equipo_local": "Kifisia",
+      "equipo_visitante": "Atromitos",
+      "favorito_predicho": "local",
+      "margen": 62.7,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
