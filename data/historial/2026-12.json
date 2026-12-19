@@ -4773,6 +4773,34 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401892121",
+      "liga_slug": "all",
+      "equipo_local": "Wellington",
+      "equipo_visitante": "Auckland",
+      "favorito_predicho": "local",
+      "margen": 56.4,
+      "confianza_elo": 85.9,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401877501",
+      "liga_slug": "all",
+      "equipo_local": "JEF Utd Chiba",
+      "equipo_visitante": "Cerezo Osaka",
+      "favorito_predicho": "local",
+      "margen": 40.2,
+      "confianza_elo": 25.0,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
