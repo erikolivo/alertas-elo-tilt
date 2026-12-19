@@ -5165,6 +5165,76 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401888216",
+      "liga_slug": "all",
+      "equipo_local": "Galatasaray",
+      "equipo_visitante": "Alanyaspor",
+      "favorito_predicho": "local",
+      "margen": 76.9,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401932153",
+      "liga_slug": "caf.champions",
+      "equipo_local": "C. Africain",
+      "equipo_visitante": "MC Alger",
+      "favorito_predicho": "local",
+      "margen": 41.0,
+      "confianza_elo": 32.1,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401932152",
+      "liga_slug": "caf.champions",
+      "equipo_local": "Zamalek",
+      "equipo_visitante": "Young Africans",
+      "favorito_predicho": "local",
+      "margen": 70.4,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401932100",
+      "liga_slug": "caf.confed",
+      "equipo_local": "CD Primeiro",
+      "equipo_visitante": "ASKO Kara",
+      "favorito_predicho": "local",
+      "margen": 52.1,
+      "confianza_elo": 72.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401901981",
+      "liga_slug": "rsa.1",
+      "equipo_local": "AmaZulu",
+      "equipo_visitante": "Kruger",
+      "favorito_predicho": "local",
+      "margen": 62.0,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
