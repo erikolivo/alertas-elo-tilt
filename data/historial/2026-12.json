@@ -5403,6 +5403,62 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401932149",
+      "liga_slug": "caf.champions",
+      "equipo_local": "Maghreb",
+      "equipo_visitante": "Horoya",
+      "favorito_predicho": "local",
+      "margen": 44.0,
+      "confianza_elo": 45.0,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401932117",
+      "liga_slug": "caf.confed",
+      "equipo_local": "Durban",
+      "equipo_visitante": "Al Ahli Tripoli",
+      "favorito_predicho": "visitante",
+      "margen": 65.4,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401875481",
+      "liga_slug": "ned.2",
+      "equipo_local": "Almere City",
+      "equipo_visitante": "Vitesse",
+      "favorito_predicho": "local",
+      "margen": 61.7,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401878912",
+      "liga_slug": "all",
+      "equipo_local": "Royal Charleroi",
+      "equipo_visitante": "Genk",
+      "favorito_predicho": "local",
+      "margen": 54.0,
+      "confianza_elo": 81.2,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
