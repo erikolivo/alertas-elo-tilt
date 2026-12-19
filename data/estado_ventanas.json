@@ -1009,6 +1009,21 @@
       "cerrada_en": null,
       "intentos_cierre": 0,
       "ultimo_intento_cierre": null
+    },
+    "2026-12-19T18:00:00-05:00": {
+      "anunciada": true,
+      "anunciada_en": "2026-12-19T17:45:40.560346-05:00",
+      "fixture_ids": [
+        "401942253",
+        "401940751"
+      ],
+      "favoritos_alertados": [
+        "401942253"
+      ],
+      "cerrada": false,
+      "cerrada_en": null,
+      "intentos_cierre": 0,
+      "ultimo_intento_cierre": null
     }
   }
 }
