@@ -5459,6 +5459,62 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401882762",
+      "liga_slug": "all",
+      "equipo_local": "Barcelona",
+      "equipo_visitante": "Real Sociedad",
+      "favorito_predicho": "local",
+      "margen": 77.6,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401885596",
+      "liga_slug": "all",
+      "equipo_local": "Lyonnes",
+      "equipo_visitante": "Fleury",
+      "favorito_predicho": "local",
+      "margen": 77.2,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401883086",
+      "liga_slug": "all",
+      "equipo_local": "Almería",
+      "equipo_visitante": "Valladolid",
+      "favorito_predicho": "local",
+      "margen": 54.7,
+      "confianza_elo": 85.9,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401885364",
+      "liga_slug": "all",
+      "equipo_local": "Arouca",
+      "equipo_visitante": "Casa Pia",
+      "favorito_predicho": "local",
+      "margen": 55.4,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
