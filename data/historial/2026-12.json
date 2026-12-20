@@ -5907,6 +5907,62 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401882763",
+      "liga_slug": "all",
+      "equipo_local": "Deportivo",
+      "equipo_visitante": "Real Madrid",
+      "favorito_predicho": "visitante",
+      "margen": 52.2,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401882286",
+      "liga_slug": "all",
+      "equipo_local": "Castellón",
+      "equipo_visitante": "Granada",
+      "favorito_predicho": "local",
+      "margen": 62.3,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401940160",
+      "liga_slug": "all",
+      "equipo_local": "Arsenal Sarandi",
+      "equipo_visitante": "Camioneros",
+      "favorito_predicho": "local",
+      "margen": 56.3,
+      "confianza_elo": 78.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401885359",
+      "liga_slug": "all",
+      "equipo_local": "Santa Clara",
+      "equipo_visitante": "Vitória ",
+      "favorito_predicho": "local",
+      "margen": 47.7,
+      "confianza_elo": 68.5,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
