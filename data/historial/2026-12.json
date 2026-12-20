@@ -5515,6 +5515,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401942556",
+      "liga_slug": "all",
+      "equipo_local": "Cruz Azul",
+      "equipo_visitante": "Necaxa",
+      "favorito_predicho": "local",
+      "margen": 58.3,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
