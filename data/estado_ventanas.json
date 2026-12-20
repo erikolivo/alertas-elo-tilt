@@ -950,10 +950,10 @@
         "401913217"
       ],
       "favoritos_alertados": [],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 3,
-      "ultimo_intento_cierre": "2026-12-20T00:19:11.529637-05:00"
+      "cerrada": true,
+      "cerrada_en": "2026-12-20T00:49:16.206192-05:00",
+      "intentos_cierre": 4,
+      "ultimo_intento_cierre": "2026-12-20T00:49:16.206192-05:00"
     },
     "2026-12-19T22:00:00-05:00": {
       "anunciada": true,
@@ -978,6 +978,16 @@
     "2026-12-20T00:00:00-05:00": {
       "anunciada": true,
       "anunciada_en": "2026-12-19T23:49:07.932675-05:00",
+      "fixture_ids": [],
+      "favoritos_alertados": [],
+      "cerrada": false,
+      "cerrada_en": null,
+      "intentos_cierre": 0,
+      "ultimo_intento_cierre": null
+    },
+    "2026-12-20T01:00:00-05:00": {
+      "anunciada": true,
+      "anunciada_en": "2026-12-20T00:49:16.206192-05:00",
       "fixture_ids": [],
       "favoritos_alertados": [],
       "cerrada": false,
