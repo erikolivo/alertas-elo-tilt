@@ -6047,6 +6047,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401885358",
+      "liga_slug": "all",
+      "equipo_local": "Sporting",
+      "equipo_visitante": "Estoril",
+      "favorito_predicho": "local",
+      "margen": 75.2,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
