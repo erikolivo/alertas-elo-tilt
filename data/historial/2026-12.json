@@ -6019,6 +6019,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401885363",
+      "liga_slug": "all",
+      "equipo_local": "Braga",
+      "equipo_visitante": "Académico",
+      "favorito_predicho": "local",
+      "margen": 41.3,
+      "confianza_elo": 24.9,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
