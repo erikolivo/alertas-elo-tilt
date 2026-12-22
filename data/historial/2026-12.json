@@ -6005,6 +6005,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401925379",
+      "liga_slug": "all",
+      "equipo_local": "Bengaluru",
+      "equipo_visitante": "Punjab FC",
+      "favorito_predicho": "local",
+      "margen": 65.1,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
