@@ -6075,6 +6075,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401939313",
+      "liga_slug": "all",
+      "equipo_local": "Retró",
+      "equipo_visitante": "ABC",
+      "favorito_predicho": "local",
+      "margen": 41.3,
+      "confianza_elo": 47.5,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
