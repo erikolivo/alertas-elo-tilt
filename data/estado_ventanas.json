@@ -735,10 +735,10 @@
       "anunciada_en": "2026-12-24T13:46:18.806904-05:00",
       "fixture_ids": [],
       "favoritos_alertados": [],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 0,
-      "ultimo_intento_cierre": null
+      "cerrada": true,
+      "cerrada_en": "2026-12-24T16:19:00.778143-05:00",
+      "intentos_cierre": 1,
+      "ultimo_intento_cierre": "2026-12-24T16:19:00.778143-05:00"
     },
     "2026-12-24T15:00:00-05:00": {
       "anunciada": true,
