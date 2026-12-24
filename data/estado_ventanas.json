@@ -669,10 +669,10 @@
         "401942555"
       ],
       "favoritos_alertados": [],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 3,
-      "ultimo_intento_cierre": "2026-12-23T19:25:34.745879-05:00"
+      "cerrada": true,
+      "cerrada_en": "2026-12-23T19:55:43.599477-05:00",
+      "intentos_cierre": 4,
+      "ultimo_intento_cierre": "2026-12-23T19:55:43.599477-05:00"
     },
     "2026-12-23T17:00:00-05:00": {
       "anunciada": true,
