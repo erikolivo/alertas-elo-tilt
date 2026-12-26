@@ -6131,6 +6131,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401878898",
+      "liga_slug": "all",
+      "equipo_local": "Standard Liege",
+      "equipo_visitante": "Union SG",
+      "favorito_predicho": "visitante",
+      "margen": 46.3,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
