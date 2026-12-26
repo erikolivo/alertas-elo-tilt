@@ -6103,6 +6103,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401899478",
+      "liga_slug": "all",
+      "equipo_local": "Avellino",
+      "equipo_visitante": "Juve Stabia",
+      "favorito_predicho": "local",
+      "margen": 41.3,
+      "confianza_elo": 29.0,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
