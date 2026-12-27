@@ -6145,6 +6145,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401915248",
+      "liga_slug": "all",
+      "equipo_local": "Cartaginés",
+      "equipo_visitante": "Alajuelense",
+      "favorito_predicho": "local",
+      "margen": 50.6,
+      "confianza_elo": 66.2,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
