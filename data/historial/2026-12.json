@@ -6159,6 +6159,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401878904",
+      "liga_slug": "all",
+      "equipo_local": "KAA Gent",
+      "equipo_visitante": "Antwerp",
+      "favorito_predicho": "local",
+      "margen": 53.8,
+      "confianza_elo": 84.6,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
