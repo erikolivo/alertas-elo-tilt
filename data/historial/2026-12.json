@@ -6327,6 +6327,48 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401879677",
+      "liga_slug": "all",
+      "equipo_local": "Birmingham",
+      "equipo_visitante": "Cardiff",
+      "favorito_predicho": "local",
+      "margen": 46.4,
+      "confianza_elo": 55.2,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401880026",
+      "liga_slug": "all",
+      "equipo_local": "Reading",
+      "equipo_visitante": "Peterborough",
+      "favorito_predicho": "local",
+      "margen": 54.9,
+      "confianza_elo": 76.8,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401885350",
+      "liga_slug": "all",
+      "equipo_local": "Benfica",
+      "equipo_visitante": "Sporting",
+      "favorito_predicho": "local",
+      "margen": 49.4,
+      "confianza_elo": 61.1,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
