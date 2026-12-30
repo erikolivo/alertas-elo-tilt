@@ -598,10 +598,10 @@
         "401952082"
       ],
       "favoritos_alertados": [],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 3,
-      "ultimo_intento_cierre": "2026-12-29T19:22:17.055456-05:00"
+      "cerrada": true,
+      "cerrada_en": "2026-12-29T19:52:23.966465-05:00",
+      "intentos_cierre": 4,
+      "ultimo_intento_cierre": "2026-12-29T19:52:23.966465-05:00"
     },
     "2026-12-29T17:00:00-05:00": {
       "anunciada": true,
