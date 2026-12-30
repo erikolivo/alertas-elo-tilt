@@ -6383,6 +6383,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401944163",
+      "liga_slug": "all",
+      "equipo_local": "América",
+      "equipo_visitante": "Santos",
+      "favorito_predicho": "local",
+      "margen": 57.5,
+      "confianza_elo": 98.9,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
