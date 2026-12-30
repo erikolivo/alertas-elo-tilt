@@ -6397,6 +6397,34 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401878294",
+      "liga_slug": "all",
+      "equipo_local": "Hibernian",
+      "equipo_visitante": "St Mirren",
+      "favorito_predicho": "local",
+      "margen": 47.0,
+      "confianza_elo": 59.6,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    },
+    {
+      "fixture_id": "401878292",
+      "liga_slug": "all",
+      "equipo_local": "Rangers",
+      "equipo_visitante": "Dundee",
+      "favorito_predicho": "local",
+      "margen": 77.9,
+      "confianza_elo": 100.0,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }

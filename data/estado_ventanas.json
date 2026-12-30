@@ -660,10 +660,10 @@
         "401878294",
         "401878292"
       ],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 3,
-      "ultimo_intento_cierre": "2026-12-30T17:20:17.638913-05:00"
+      "cerrada": true,
+      "cerrada_en": "2026-12-30T17:50:26.640092-05:00",
+      "intentos_cierre": 4,
+      "ultimo_intento_cierre": "2026-12-30T17:50:26.640092-05:00"
     },
     "2026-12-30T15:00:00-05:00": {
       "anunciada": true,
@@ -681,8 +681,8 @@
       "favoritos_alertados": [],
       "cerrada": false,
       "cerrada_en": null,
-      "intentos_cierre": 1,
-      "ultimo_intento_cierre": "2026-12-30T17:20:17.638913-05:00"
+      "intentos_cierre": 2,
+      "ultimo_intento_cierre": "2026-12-30T17:50:26.640092-05:00"
     },
     "2026-12-30T16:00:00-05:00": {
       "anunciada": true,
