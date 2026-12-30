@@ -6425,6 +6425,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401952082",
+      "liga_slug": "all",
+      "equipo_local": "Tigres",
+      "equipo_visitante": "Jaiba Brava",
+      "favorito_predicho": "local",
+      "margen": 44.0,
+      "confianza_elo": 43.2,
+      "enviada": false,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
