@@ -6453,6 +6453,20 @@
       "resultado": null,
       "goles": null,
       "acierto": null
+    },
+    {
+      "fixture_id": "401900843",
+      "liga_slug": "all",
+      "equipo_local": "Al Ittihad",
+      "equipo_visitante": "Al Taawoun",
+      "favorito_predicho": "local",
+      "margen": 52.2,
+      "confianza_elo": 88.6,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
     }
   ]
 }
