@@ -715,10 +715,10 @@
       "anunciada_en": "2027-01-01T13:49:09.389158-05:00",
       "fixture_ids": [],
       "favoritos_alertados": [],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 0,
-      "ultimo_intento_cierre": null
+      "cerrada": true,
+      "cerrada_en": "2027-01-01T16:20:47.697922-05:00",
+      "intentos_cierre": 1,
+      "ultimo_intento_cierre": "2027-01-01T16:20:47.697922-05:00"
     },
     "2027-01-01T15:00:00-05:00": {
       "anunciada": true,
