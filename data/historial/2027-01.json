@@ -1,0 +1,18 @@
+{
+  "ventanas": [
+    {
+      "fixture_id": "401879182",
+      "liga_slug": "all",
+      "equipo_local": "Leeds",
+      "equipo_visitante": "Everton",
+      "favorito_predicho": "local",
+      "margen": 49.6,
+      "confianza_elo": 52.7,
+      "enviada": true,
+      "resultado_categoria": "pendiente",
+      "resultado": null,
+      "goles": null,
+      "acierto": null
+    }
+  ]
+}
