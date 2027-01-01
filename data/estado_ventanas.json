@@ -707,10 +707,10 @@
         "401892109"
       ],
       "favoritos_alertados": [],
-      "cerrada": false,
-      "cerrada_en": null,
-      "intentos_cierre": 3,
-      "ultimo_intento_cierre": "2027-01-01T02:21:47.748130-05:00"
+      "cerrada": true,
+      "cerrada_en": "2027-01-01T02:51:53.030181-05:00",
+      "intentos_cierre": 4,
+      "ultimo_intento_cierre": "2027-01-01T02:51:53.030181-05:00"
     },
     "2027-01-01T00:00:00-05:00": {
       "anunciada": true,
