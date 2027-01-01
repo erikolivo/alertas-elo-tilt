@@ -1,15 +1,5 @@
 {
   "ventanas": {
-    "2026-12-28T21:00:00-05:00": {
-      "anunciada": true,
-      "anunciada_en": "2026-12-28T20:45:40.952576-05:00",
-      "fixture_ids": [],
-      "favoritos_alertados": [],
-      "cerrada": true,
-      "cerrada_en": "2026-12-28T23:19:33.350419-05:00",
-      "intentos_cierre": 1,
-      "ultimo_intento_cierre": "2026-12-28T23:19:33.350419-05:00"
-    },
     "2026-12-28T22:00:00-05:00": {
       "anunciada": true,
       "anunciada_en": "2026-12-28T21:49:15.942402-05:00",
