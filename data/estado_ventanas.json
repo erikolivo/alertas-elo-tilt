@@ -651,8 +651,8 @@
       ],
       "cerrada": false,
       "cerrada_en": null,
-      "intentos_cierre": 0,
-      "ultimo_intento_cierre": null
+      "intentos_cierre": 1,
+      "ultimo_intento_cierre": "2027-01-02T01:16:46.180814-05:00"
     },
     "2027-01-02T00:00:00-05:00": {
       "anunciada": true,
